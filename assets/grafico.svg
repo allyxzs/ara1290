@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-label="Campaign efficiency score">
+<rect width="880" height="520" fill="#240f10"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff1f1">ARA 1290 — Campaign efficiency score (0-100)</text>
+<text x="40" y="108" font-family="monospace" font-size="15" fill="#fecaca">Santa Clara Partnerships</text>
+<rect x="300" y="86" width="420.0" height="34" rx="9" fill="#fbbf24"/>
+<text x="732.0" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">100.0 star</text>
+<text x="40" y="172" font-family="monospace" font-size="15" fill="#fecaca">Mercado Weekend Event</text>
+<rect x="300" y="150" width="388.9" height="34" rx="9" fill="#fbbf24"/>
+<text x="700.9" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">92.6 star</text>
+<text x="40" y="236" font-family="monospace" font-size="15" fill="#fecaca">Centro Lunch Promo</text>
+<rect x="300" y="214" width="383.5" height="34" rx="9" fill="#fbbf24"/>
+<text x="695.5" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">91.3 star</text>
+<text x="40" y="300" font-family="monospace" font-size="15" fill="#fecaca">Jardim Alto Search</text>
+<rect x="300" y="278" width="352.8" height="34" rx="9" fill="#fbbf24"/>
+<text x="664.8" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">84.0 star</text>
+<text x="40" y="364" font-family="monospace" font-size="15" fill="#fecaca">Vila Nova Flyers</text>
+<rect x="300" y="342" width="277.6" height="34" rx="9" fill="#fbbf24"/>
+<text x="589.6" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">66.1 star</text>
+<text x="40" y="428" font-family="monospace" font-size="15" fill="#fecaca">Porto Velho Radio Spot</text>
+<rect x="300" y="406" width="134.4" height="34" rx="9" fill="#f87171"/>
+<text x="446.4" y="428" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">32.0 pause</text>
+</svg>

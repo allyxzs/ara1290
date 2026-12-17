@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1290">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#1c0d0d"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<path d="M120 34 C82 34 54 62 54 98 C54 142 120 196 120 196 C120 196 186 142 186 98 C186 62 158 34 120 34 Z" fill="url(#g)"/><circle cx="120" cy="98" r="30" fill="#1c0d0d"/><path d="M104 108 L116 92 L128 102 L140 84" fill="none" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+<text x="120" y="208" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#f4f6ff">ARA 1290</text>
+</svg>
