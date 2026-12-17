@@ -1,0 +1,10 @@
+{
+  "campaigns": [
+    {"campaign": "Centro Lunch Promo", "channel": "social", "neighborhood": "Centro", "budget": 4000, "spent": 3200, "reach": 48000, "leads": 640, "sales": 128, "revenue": 9600},
+    {"campaign": "Vila Nova Flyers", "channel": "flyers", "neighborhood": "Vila Nova", "budget": 1500, "spent": 1400, "reach": 22000, "leads": 310, "sales": 41, "revenue": 2870},
+    {"campaign": "Jardim Alto Search", "channel": "search", "neighborhood": "Jardim Alto", "budget": 5000, "spent": 4600, "reach": 31000, "leads": 720, "sales": 151, "revenue": 12080},
+    {"campaign": "Porto Velho Radio Spot", "channel": "radio", "neighborhood": "Porto Velho", "budget": 3000, "spent": 2950, "reach": 65000, "leads": 240, "sales": 22, "revenue": 1540},
+    {"campaign": "Santa Clara Partnerships", "channel": "partnerships", "neighborhood": "Santa Clara", "budget": 1200, "spent": 800, "reach": 9000, "leads": 190, "sales": 57, "revenue": 5130},
+    {"campaign": "Mercado Weekend Event", "channel": "events", "neighborhood": "Mercado", "budget": 2800, "spent": 2350, "reach": 18000, "leads": 350, "sales": 84, "revenue": 6720}
+  ]
+}
